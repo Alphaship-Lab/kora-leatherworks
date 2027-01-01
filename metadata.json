@@ -1,0 +1,6 @@
+{
+  "name": "Kora Leatherworks",
+  "description": "Small-batch full-grain leather goods storefront with upfront shipping and guest checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
